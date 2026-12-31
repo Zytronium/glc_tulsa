@@ -33,6 +33,11 @@
   "overrides": {
     "@vercel/analytics": {
       "next": "$next"
+    },
+    "tinacms": {
+      "mermaid": {
+        "katex": "^0.19.6"
+      }
     }
   }
 }
