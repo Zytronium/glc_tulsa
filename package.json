@@ -11,7 +11,7 @@
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
     "argon2": "^0.45.1",
-    "next": "16.5.0-canary.43",
+    "next": "16.5.2",
     "react": "19.2.4",
     "react-dom": "19.2.4",
     "sharp": "0.35.5",
